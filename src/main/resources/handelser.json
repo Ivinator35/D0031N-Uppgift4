@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1241541",
+    "kurskod": "D0031N",
+    "titel": "D0031N Lektion",
+    "start": "2026-12-10T13:00",
+    "slut": "2026-12-10T14:30",
+    "plats": "A1301",
+    "beskrivning": "Lärare: Jean Claude Byungura\nZoom: https://ltu-se.zoom.us/j/64796979928"
+  },
+  {
+    "id": "1241542",
+    "kurskod": "D0031N",
+    "titel": "D0031N Lektion",
+    "start": "2026-12-17T13:00",
+    "slut": "2026-12-17T14:30",
+    "plats": "A1301",
+    "beskrivning": "Lärare: Jean Claude Byungura\nZoom: https://ltu-se.zoom.us/j/64796979928"
+  },
+  {
+    "id": "TEST-0001",
+    "kurskod": "D0031N",
+    "titel": "D0031N Föreläsning",
+    "start": "2027-01-18T08:15",
+    "slut": "2027-01-18T09:45",
+    "plats": "A117",
+    "beskrivning": ""
+  },
+  {
+    "id": "TEST-0002",
+    "kurskod": "D0031N",
+    "titel": "D0031N Handledning",
+    "start": "2027-04-12T10:15",
+    "slut": "2027-04-12T11:45",
+    "plats": "",
+    "beskrivning": "Lärare: Jean Claude Byungura"
+  }
+]
